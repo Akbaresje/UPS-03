@@ -113,7 +113,7 @@ scrollspy highlights whichever section is in view.
 **Documentation gallery** — in `projects.html` (section after the project cards), each
 `<section class="gallery-group" data-cat="...">` holds one project's photos. Use the same
 `data-cat` values as the project cards so the filters also apply to the gallery. Keep photos
-to about 1000 px on the long side and JPG quality ~80.
+to about 1200 px on the long side and JPG quality ~80.
 
 **Colours and type** — all design tokens are at the top of `style.css`
 (`--green`, `--orange`, `--navy-950`, `--font-display`, `--font-body`). The brand green
@@ -170,8 +170,8 @@ instead, replace the `window.open(...)` call in `initForm()` with a `fetch` to y
   `apple-touch-icon.png`.
 - Scroll-reveal animations are progressive enhancement: a `<noscript>` block makes all
   `[data-reveal]` elements visible when JavaScript is off.
-- Images referenced by the pages total about 1.4 MB, plus about 6.7 MB for the documentation
-  gallery in `assets/img/galeri/` (70 JPG, longest side 1000 px, quality 80). Below-the-fold images are lazy-loaded.
+- Images referenced by the pages total about 1.4 MB, plus about 11.7 MB for the documentation
+  gallery in `assets/img/galeri/` (70 JPG, longest side 1200 px, quality 80). Below-the-fold images are lazy-loaded.
   The company profile PDF (`assets/docs/UPS-Company-Profile-2026.pdf`, ~3.3 MB) is a
   download only, linked from the footer and the About page CTA.
 - Fonts (Inter and Space Grotesk, latin + latin-ext woff2) are self-hosted under
